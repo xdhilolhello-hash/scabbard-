@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "hipscabbard",
+  "version": "${version}",
+  "name": "Hip Scabbard",
+  "description": "Shows a sword from your hotbar hanging on your hip. Revives the scabbard sword feature removed from Not Enough Animations in 1.21.9+.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.hipscabbard.HipScabbardClient"]
+  },
+  "mixins": ["hipscabbard.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
